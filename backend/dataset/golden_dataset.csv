@@ -1,0 +1,6 @@
+email_id,email_text,expected_category
+1,I want to request a refund for my order.,Billing
+2,I cannot login to my account. Please help me reset my password.,Account Issues
+3,The application is showing an error when I try to open it.,Technical Support
+5,I was charged twice for my subscription.,Billing
+6,I have a question about your service.,General Enquiry
