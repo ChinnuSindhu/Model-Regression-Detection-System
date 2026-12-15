@@ -4,3 +4,4 @@ email_id,email_text,expected_category
 3,The application is showing an error when I try to open it.,Technical Support
 5,I was charged twice for my subscription.,Billing
 6,I have a question about your service.,General Enquiry
+10,I have a question about your service.,General Enquiry
